@@ -1,0 +1,255 @@
+/* =========================
+   RESET & VARIABLE
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #e91e63;
+    --secondary: #ff4081;
+    --dark: #333;
+    --light: #f8f9fa;
+    --success: #4caf50;
+    --danger: #f44336;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+    background: var(--light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header {
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary);
+}
+
+.logo i {
+    font-size: 1.8rem;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: var(--primary);
+}
+
+.cart-btn {
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: var(--primary);
+    color: #fff;
+    font-size: .7rem;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================
+   PRODUK
+   ========================= */
+.produk {
+    padding: 60px 0;
+}
+
+.produk h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.produk-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.produk-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-5px);
+}
+
+.produk-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.produk-card p {
+    margin-bottom: 8px;
+    font-size: .95rem;
+}
+
+.produk-card button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.produk-card button:hover {
+    background: var(--secondary);
+}
+
+/* =========================
+   CRUD BUTTON
+   ========================= */
+.produk-card a button {
+    background: #6c757d;
+    margin-top: 8px;
+}
+
+.produk-card a:last-child button {
+    background: var(--danger);
+}
+
+/* =========================
+   FORM (TAMBAH / EDIT)
+   ========================= */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: var(--secondary);
+}
+
+/* =========================
+   CHECKOUT BUTTON
+   ========================= */
+.checkout-btn {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.checkout-btn button {
+    padding: 12px 30px;
+    background: var(--success);
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.checkout-btn button:hover {
+    opacity: .9;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer {
+    background: var(--dark);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.produk-img {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.produk-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
